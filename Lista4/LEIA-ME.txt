@@ -1,0 +1,10 @@
+Lista 4 - Programação de Computadores
+Marcos Vinícios Andrade da Silva
+
+Não escrevi o código desta lista. Usei inteligência artificial para entender
+o que cada questão pede e como o código funciona: fui estudando uma por uma,
+respondendo perguntas sobre o que cada parte faz. Os comentários no fim de
+cada arquivo são meus, do que eu entendi de cada questão.
+
+Fiz também o desafio bônus: todos os exercícios avisam se clicar no botão
+com algum campo vazio.
