@@ -1,0 +1,8 @@
+Lista 3 - Programação de Computadores
+Marcos Vinícios Andrade da Silva
+
+Usei inteligência artificial como tutor para me ajudar a entender as questões.
+Fui estudando uma por uma, respondendo perguntas sobre o que cada código faz,
+e os comentários no fim de cada arquivo são meus, do que eu entendi de cada questão.
+
+As questões 28, 29 e 30 eu não fiz.
